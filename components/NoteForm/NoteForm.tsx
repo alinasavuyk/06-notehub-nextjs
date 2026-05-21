@@ -1,7 +1,7 @@
 import css from './NoteForm.module.css'
 import { useMutation, useQueryClient } from '@tanstack/react-query';
 import {createNote, type CreateNotePayload} from '@/lib/api'
-import type {NoteTag} from '@/.next/types/note'
+import type {NoteTag} from '@/types/note'
 import { Formik, Form, Field, ErrorMessage } from 'formik';
 import * as Yup from 'yup';
 
