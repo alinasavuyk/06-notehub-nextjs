@@ -4,7 +4,7 @@ import {
   QueryClient,
 } from '@tanstack/react-query';
 import { fetchNotesById } from '@/lib/api';
-import NoteDetailsClient from '@/components/NoteDetails/NoteDetails.client';
+import NoteDetailsClient from '@/app/notes/[id]/NoteDetails.client';
 
 interface Props {
   params: Promise<{ id: string }>;
